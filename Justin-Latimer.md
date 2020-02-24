@@ -1,0 +1,1 @@
+Born in the blizzard of '76, Justin Latimer was born to explore and endeavor all of life and it's trials and tribulations.  Have you met him, or heard him play his bass while playing harmonica at the same time.  Truly a moment not to be missed.
